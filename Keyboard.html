@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Keyboard Actions Practice</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 30px; background: #f5f5f5; }
+    h1 { text-align: center; }
+    .container { max-width: 800px; margin: auto; }
+    label { display: block; margin-top: 20px; font-weight: bold; }
+    input[type="text"], textarea {
+      width: 100%; padding: 10px; font-size: 16px;
+      border: 1px solid #ccc; border-radius: 6px;
+    }
+    .note { margin-top: 10px; font-size: 14px; color: #555; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Keyboard Actions Practice</h1>
+
+    <label for="upperBox">Type in UPPERCASE here:</label>
+    <input type="text" id="upperBox">
+    <div class="note">Hint: Practice SHIFT + typing.</div>
+
+    <label for="copySource">Copy From (source):</label>
+    <input type="text" id="copySource" placeholder="Enter text to copy">
+
+    <label for="copyTarget">Paste Here (target):</label>
+    <input type="text" id="copyTarget" placeholder="Paste using CTRL+V">
+
+    <label for="multiLine">Multi-line Notes:</label>
+    <textarea id="multiLine" rows="4"></textarea>
+
+    <label for="shortcutBox">Shortcut Key Test:</label>
+    <input type="text" id="shortcutBox">
+  </div>
+</body>
+</html>
